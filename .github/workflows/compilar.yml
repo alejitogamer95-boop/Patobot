@@ -65,7 +65,7 @@ jobs:
 
       - name: Compilar ejecutable
         run: |
-          python -m PyInstaller --noconsole --onefile --clean --name PatoBot PatoBot_V2.3.py
+          python -m PyInstaller --noconsole --onefile --clean --name PatoBot PatoBot_v2.3.py
 
       - name: Comprobar ejecutable
         shell: pwsh
